@@ -1,11 +1,13 @@
 import './about.css'
+import myself from './../assets/images/myself.JPG'
 
 export default function About() {
     return (
         <div class="about">
             <div class="aboutme">
                 {/* Insert my picture */}
-                <img src="/images/myself.JPG" />
+                {/* <img src="/images/myself.JPG" /> */}
+                <img src={myself} alt="Myself" />
                 <div class="intro">
                     <h1>Name: Shiori Takeda</h1>
                     

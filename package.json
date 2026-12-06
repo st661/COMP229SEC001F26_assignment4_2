@@ -3,15 +3,16 @@
   "version": "1.0.0",
   "type": "module",
   "main": "index.js",
-  "author": "Blessing",
+  "author": "Shiori",
   "license": "MIT",
   "devDependencies": {
     "@babel/core": "^7.25.2",
     "@babel/preset-env": "^7.25.4",
     "@babel/preset-react": "^7.25.9",
     "babel-loader": "^9.2.1",
-    "concurrently": "^8.2.0",
-    "nodemon": "^2.0.22"
+    "concurrently": "^10.1.0",
+    "nodemon": "^3.1.14",
+    "vite": "^8.4.1"
   },
   "scripts": {
     "dev": "concurrently 'vite' \"nodemon server.js\"",
@@ -22,10 +23,11 @@
   "dependencies": {
     "body-parser": "^1.20.3",
     "compression": "^1.7.4",
+    "connect": "^3.7.0",
     "cookie-parser": "^1.4.6",
     "cors": "^2.8.5",
     "crypto": "^1.0.1",
-    "express": "^4.21.0",
+    "express": "^5.3.0",
     "express-jwt": "^8.4.1",
     "formidable": "^3.5.2",
     "global": "^4.4.0",
