@@ -5,7 +5,10 @@ export default function Home() {
     return (
         <div className="home">
             <h1>Welcome to my portfolio!</h1>
-            <p>Thank you for visiting my portfolio. <br />Please explore the sections below to learn more about my background and experience: </p>
+            <p>Thank you for visiting my portfolio. <br />Please explore the sections below to learn more about my background and experience!</p>
+            <p>
+                I am a passionate web developer with experience in creating dynamic and user-friendly websites. My expertise includes HTML, CSS, JavaScript, and various web development frameworks.
+            </p>
             <br />
             <ul className="links">
                 <li><Link to="/"><p><img src="/images/dogpad.png" />Home</p></Link></li><div className="bar" />
